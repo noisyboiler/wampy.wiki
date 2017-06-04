@@ -9,7 +9,7 @@ Choosing a license has been a bit tricky because of not much understanding of th
 > Copyleft is the practice of offering people the right to freely distribute copies and modified versions of a work with the stipulation that the same rights be preserved in derivative works down the line, i.e. derivative work can only be distributed under the same license terms.
 
 ## What I want from a license
-- encourage open source development, but not insist on it
+- encourage open source development
 - wampy should be able to be used freely in other projects whether open source or not
 - i am not liable for any claim, damages or other liabilities arisen by using the software
 - i'd like some idea of how wampy is being used and what modifications are being made
