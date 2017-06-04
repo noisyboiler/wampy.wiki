@@ -12,9 +12,10 @@ Choosing a license has been a bit tricky because of not much understanding of th
 - encourage open source development, but not insist on it
 - wampy should be able to be used freely in other projects whether open source or not
 - i am not liable for any claim, damages or other liabilities arisen by using the software
-- don’t want other people selling my software
+- i'd like some idea of how wampy is being used and what modifications are being made
+- i don’t want other people moniterising wampy
 
-I appreciate that the final point here is incompatible with open source software!
+I appreciate that the final point here is somewhat incompatible with open source software!
 
 ## Licenses
 
@@ -74,3 +75,7 @@ I appreciate that the final point here is incompatible with open source software
 ### The Unlicense
 - no conditions whatsoever which dedicates works to the public domain
 - Unlicensed works, modifications, and larger works may be distributed under different terms and without source code.
+
+## What license should wampy have???
+
+i dunno. Maybe GNU Lesser General Public License? maybe Mozilla public License?
