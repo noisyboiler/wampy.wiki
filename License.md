@@ -79,9 +79,12 @@ I appreciate that the final point here is somewhat incompatible with open source
 
 ## My Choice
 
-I am choosing the Mozilla Public License because:
+I am choosing the [Mozilla Public License](https://www.mozilla.org/en-US/MPL/2.0/) because:
 - It requires modifications to be shared, hence meeting my requirement of encouraging open source development
 - It allows users to use wampy in propriety software
 - By requiring modifications to be share, in theory, i should be able to keep tabs on how wampy is being used
 - Mozilla is a non-profit organisation that I respect
 - it's compatible with the GNU licenses
+
+
+
