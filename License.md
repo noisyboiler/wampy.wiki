@@ -83,6 +83,7 @@ I am choosing the [Mozilla Public License](https://www.mozilla.org/en-US/MPL/2.0
 - It requires modifications to be shared, hence meeting my requirement of encouraging open source development
 - It allows users to use wampy in propriety software
 - By requiring modifications to be share, in theory, i should be able to keep tabs on how wampy is being used
+- I'm not liable if bad stuff happens to a user!
 - Mozilla is a non-profit organisation that I respect
 - it's compatible with the GNU licenses
 
