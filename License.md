@@ -59,6 +59,7 @@ I appreciate that the final point here is somewhat incompatible with open source
 - permissive
 - requires preservation of the copyright notice and disclaimer
 - require preservation of copyright and license notices in every licensed file
+- Does not require end user changes to be made available
 - Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 - allows the user of the software the freedom to use the software for any purpose, to distribute it, to modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties
 - If a NOTICE text file is included as part of the distribution of the original work, then derivative works must include a readable copy of these notices
