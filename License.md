@@ -77,4 +77,11 @@ I appreciate that the final point here is somewhat incompatible with open source
 - no conditions whatsoever which dedicates works to the public domain
 - Unlicensed works, modifications, and larger works may be distributed under different terms and without source code.
 
-## What license should wampy have???
+## My Choice
+
+I am choosing the Mozilla Public License because:
+- It requires modifications to be shared, hence meeting my requirement of encouraging open source development
+- It allows users to use wampy in propriety software
+- By requiring modifications to be share, in theory, i should be able to keep tabs on how wampy is being used
+- Mozilla is a non-profit organisation that I respect
+- it's compatible with the GNU licenses
