@@ -1,6 +1,6 @@
 # Choosing a License for wampy
 
-Choosing a license has been a bit tricky because of not much understanding of the concepts and language of them and then not being able to find the time to research them all properly. This WIKI page attempts to sort that out, describing the most popular licenses and then identify the most suitable for wampy.
+Choosing a license has been a bit tricky because of not fully understanding the concepts and language of them and then not being able to find the time to research them all properly. This WIKI page attempts to sort that out, describing the most popular licenses and then identify the most suitable for wampy.
 
 > A Permissive software license, sometimes also called BSD-like or BSD-style license, is a FOSS software license with minimal requirements about how the software can be redistributed. Examples include the MIT License, BSD licenses and the Apache license.
 
@@ -43,7 +43,7 @@ I appreciate that the final point here is somewhat incompatible with open source
 - force any modifications to be contributed back to you
 
 ### Mozilla public License
-- weal copyleft
+- weak copyleft
 - middle ground between permissive free software licenses and the GNU General Public License (GPL)
 - seeks to balance the concerns of proprietary and open source developers
 - You must make the source code for any of your changes available under MPL 
@@ -77,5 +77,3 @@ I appreciate that the final point here is somewhat incompatible with open source
 - Unlicensed works, modifications, and larger works may be distributed under different terms and without source code.
 
 ## What license should wampy have???
-
-i dunno. Maybe GNU Lesser General Public License? maybe Mozilla public License?
