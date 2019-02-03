@@ -4,7 +4,7 @@
 
 For contributors, the Client Peer base class is the way into the code.
 
-It is designed to be as dumb as possible (but I'm not suggesting you are!). It has only knowledge of the parameters it's instantiated with and then the WAMP Session it starts with them. It is intended to be _subclassed_ by applications which should add methods decorated with WAMP roles. The Client will then REGISTER these roles using the private  `register_roles` method.
+It is designed to be as dumb as possible (but I'm not suggesting you are!). It has only knowledge of the parameters it's instantiated with and then the WAMP Session it starts using them. It is intended to be _subclassed_ by applications which should add methods decorated with WAMP roles. The Client will then REGISTER these roles using the private  `register_roles` method.
 
 Registration of Roles is a part of the WAMP protocol. wampy looks for methods decorated with Roles once a Session begins, and does this by inspecting your application class at runtime. `register_roles` will only be called once your app receives the WELCOME message from a Router.
 
