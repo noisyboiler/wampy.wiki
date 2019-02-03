@@ -1,6 +1,6 @@
 # How wampy works (this page is WIP)
 
-**wampy** models **WAMP** concepts as distinct Python classes, i.e. **Peers**, **Sessions**, **Roles**, **Messages** and **Transports**, and then passes **WAMP** messages through these layers, either synchronously (when it can) or via a queue when between green thread workers. Either way, it is managed by an abstracted **MessageHandler**.
+**wampy** models **WAMP** concepts as distinct Python classes, i.e. **Peers**, **Sessions**, **Roles**, **Messages** and **Transports**, and then passes **WAMP** messages through these layers. This is done either synchronously (when it can) or via a queue when between green thread workers. Either way, **wampy** tries to manage it solely by an abstracted **MessageHandler** class.
 
 The **MessageHandler** is _pluggable_, meaning any other application or library can exploit **wampy**.
 
@@ -8,7 +8,7 @@ The **MessageHandler** is _pluggable_, meaning any other application or library 
 
 ## A wampy Client
 
-For contributors wanting to _read_ their way into **wampy**, the Client Peer base class is the route into the codebase. This class is designed to be as dumb as possible (but I'm not suggesting you are!) and it has only knowledge of the parameters it's instantiated with and then the **WAMP Session** it inevitably starts. It is fundamentally intended to be _subclassed_ by 3rd party applications, which must implement methods decorated with WAMP roles to be useful. The Client will then `REGISTER` these roles using the private  `_register_roles` method. The Client used on its own is _pointless_.
+For contributors wanting to _read_ their way into **wampy**, the Client Peer base class is the best route in. This class is designed to be as dumb as possible (but I'm not suggesting you are!) and it has only knowledge of the parameters it's instantiated with and then the **WAMP Session** it inevitably must start. It is _fundamentally_ intended to be **subclassed** by 3rd party applications which must then implement new methods decorated with **wampy** implemented **WAMP roles** to be useful. The Client will then `REGISTER` these roles using the private  `_register_roles` method. The Client used on its own is _pointless_.
 
 Registration of Roles is a part of the **WAMP** protocol. **wampy** looks for methods on the Client that are decorated with Roles once a **Session** has begun and does this by inspecting your application class instance at runtime. `_register_roles` will only be called once your app receives the `WELCOME` message from a **Router**.
 
