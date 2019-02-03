@@ -14,7 +14,7 @@ Async networking is driven by **green threads** and _not_ asyncio. There are **g
 
 ## A wampy Client
 
-For contributors wanting to read their way into **wampy**, the `Client` **Peer** [base class](https://github.com/noisyboiler/wampy/blob/master/wampy/peers/clients.py#L19) is the best route in. This class is designed to be as dumb as possible (but I'm not suggesting you are!) and it has only knowledge of the parameters it's instantiated with, and then the **WAMP Session** it inevitably must start.
+For contributors wanting to read their way into **wampy**, the `Client` **Peer** [base class](https://github.com/noisyboiler/wampy/blob/master/wampy/peers/clients.py#L19) is the best route in. This class is designed to be as dumb as possible (but I'm not suggesting you are!) and it has only knowledge of the parameters it's instantiated with and then the **WAMP Session** it inevitably must start.
 
 It is _fundamentally_ intended to be **subclassed**.
 
