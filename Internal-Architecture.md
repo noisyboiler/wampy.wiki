@@ -1,4 +1,6 @@
-# How wampy works (this page is WIP)
+# How wampy works
+
+(this page is WIP)
 
 For a background as to what **WAMP** is, please see [here](https://medium.com/@noisyboiler/the-web-application-messaging-protocol-d8efe95aeb67).
 
