@@ -6,7 +6,7 @@ For contributors, the Client Peer base class is the way into the code. It is des
 
 Registration of Roles is a part of the WAMP protocol. **wampy** looks for methods decorated with Roles once a Session has begun, and does this by inspecting your application class at runtime. `register_roles` will only be called once your app receives the WELCOME message from a Router.
 
-The Client object is *not* part of *wampy's* WAMP implementation - that is in the MessageHandler.
+The Client object is *not* part of **wampy's** WAMP implementation - that is in the **MessageHandler**. The Client is just a dumb wrapper to subclass and use as simply as possible, wherever possible.
 
 ## Begin a New Session
 
