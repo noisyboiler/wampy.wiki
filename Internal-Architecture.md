@@ -1,5 +1,7 @@
 # How wampy works (this page is WIP)
 
+For a background as to what **WAMP** is, please see [here](https://medium.com/@noisyboiler/the-web-application-messaging-protocol-d8efe95aeb67).
+
 **wampy** models **WAMP** concepts as distinct Python classes, i.e. **Peers**, **Sessions**, **Roles**, **Messages** and **Transports**, and then passes **WAMP** messages through these layers. This is done either synchronously (when it can) or via a shared queue if between green thread workers. Either way, **wampy** tries to manage it solely by an abstracted **MessageHandler** class.
 
 The **MessageHandler** is _pluggable_, meaning any other application or library can exploit **wampy**.
