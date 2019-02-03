@@ -1,1 +1,0 @@
-# wampy Internal Architecture
