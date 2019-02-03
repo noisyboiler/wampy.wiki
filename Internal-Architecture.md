@@ -1,6 +1,8 @@
 # How wampy works
 
-wampy attempts to make both its API and architecture as intuitive and simple as possible. This will help both users, contributors and teachers.
+wampy models WAMP concepts as distinct Python classes, e.g. Peers, Session and Transport, and then passes WAMP messages through these layers either directly, or via a queue - but always over green thread workers.
 
-wampy tries to model WAMP concepts as distinct - and sometimes pluggable - Python classes.
+## Send a Message
+
+....
 
