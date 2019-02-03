@@ -1,10 +1,10 @@
 # How wampy works (this page is WIP)
 
-**wampy** models **WAMP** concepts as distinct Python classes, i.e. **Peers**, **Sessions**, **Roles**, **Messages** and **Transports**, and then passes **WAMP** messages through these layers. This is done either synchronously (when it can) or via a shared queue when between green thread workers. Either way, **wampy** tries to manage it solely by an abstracted **MessageHandler** class.
+**wampy** models **WAMP** concepts as distinct Python classes, i.e. **Peers**, **Sessions**, **Roles**, **Messages** and **Transports**, and then passes **WAMP** messages through these layers. This is done either synchronously (when it can) or via a shared queue if between green thread workers. Either way, **wampy** tries to manage it solely by an abstracted **MessageHandler** class.
 
 The **MessageHandler** is _pluggable_, meaning any other application or library can exploit **wampy**.
 
-**And yes**: async networking is driven by green threads and _not_ asyncio. There are **good** reasons for this.
+**And yes**: async networking is driven by green threads and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity.
 
 ## A wampy Client
 
