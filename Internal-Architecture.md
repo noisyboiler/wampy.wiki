@@ -18,7 +18,7 @@ For contributors wanting to read their way into **wampy**, the `Client` **Peer**
 
 The `Client` object is *not* part of **wampy's** WAMP implementation - that is in the **MessageHandler**. The `Client` is just a dumb wrapper of everything for users to subclass and make apps with.
 
-For contributors, note that some of the WAMP protocol is actually implemented in the `Session` object. This surrounds the handshake behaviour or the middle finger responses - but I want to look again at this.
+For contributors, note that some of the WAMP protocol is actually implemented in the `Session` object. This just surrounds the handshake behaviour, else the middle finger response, but I want to look again at these exceptional cases.
 
 I'll now go into more detail. Assume we have an app that subclasses `Client` and defines or implements all WAMP roles.
 
