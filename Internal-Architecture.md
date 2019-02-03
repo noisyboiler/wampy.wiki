@@ -10,7 +10,7 @@ The **MessageHandler** is _pluggable_, meaning any other application or library 
 
 **And yes!**
 
-Async networking _is_ driven by **green threads** and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity for contributors.
+Async networking is driven by **green threads** and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity for contributors.
 
 ## A wampy Client
 
