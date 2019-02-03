@@ -16,9 +16,9 @@ For contributors wanting to read their way into **wampy**, the `Client` **Peer**
 
 **Registration** of **Roles** is a part of the **WAMP** protocol. **wampy** looks for methods on the `Client` that are decorated with **Roles** once a **Session** has begun and does this by inspecting your application class instance at runtime. `_register_roles` will only be called once your app receives the `WELCOME` message from a **Router**.
 
-The `Client` object is *not* part of **wampy's** WAMP implementation - that is in the **MessageHandler**. The `Client` is just a dumb wrapper of everything for users to subclass and make apps.
+The `Client` object is *not* part of **wampy's** WAMP implementation - that is in the **MessageHandler**. The `Client` is just a dumb wrapper of everything for users to subclass and make apps with.
 
-For contributors, note that some of the WAMP protocol is actually implemented in the `Session` object. This surrounds the handshake or the middle finger - I want to look again at this.
+For contributors, note that some of the WAMP protocol is actually implemented in the `Session` object. This surrounds the handshake behaviour or the middle finger responses - but I want to look again at this.
 
 I'll now go into more detail. Assume we have an app that subclasses `Client` and defines or implements all WAMP roles.
 
