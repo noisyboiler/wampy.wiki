@@ -4,7 +4,7 @@
 
 The **MessageHandler** is _pluggable_, meaning any other application or library can exploit **wampy**.
 
-**And yes**: async networking is driven by green threads and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity.
+**And yes**: async networking is driven by **green threads** and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity.
 
 ## A wampy Client
 
