@@ -18,7 +18,7 @@ For contributors wanting to read their way into **wampy**, the `Client` **Peer**
 
 It is _fundamentally_ intended to be **subclassed**.
 
-3rd party applications should subclass and define new methods decorated with **wampy** implemented **WAMP roles** to be useful. The base `Client` will then `REGISTER` these roles using the private  `_register_roles` method. The base `Client` used on its own is _pointless_ (unless you enjoy watching WAMP setup and teardown being processed?).
+3rd party applications should subclass and define new methods decorated with **wampy** implemented **WAMP roles** to be useful. The base `Client` will then `REGISTER` these roles using the private  `_register_roles` method. The base `Client` can be used on its own to PUBLISH and CALL other WAMP applications using the `publish` and `rpc` APIs.
 
 **Registration** of **Roles** is a part of the **WAMP** protocol. **wampy** looks for methods on the `Client` that are decorated with **Roles** once a **Session** has begun and does this by inspecting your application class instance at runtime. `_register_roles` will only be called once your app receives the `WELCOME` message from a **Router**.
 
