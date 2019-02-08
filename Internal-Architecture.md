@@ -8,7 +8,7 @@ For a background as to what **WAMP** is, please see [here](https://medium.com/@n
 
 The **MessageHandler** is _pluggable_, meaning any other application or library can exploit **wampy**.
 
-**And yes!**
+And **yes!**
 
 Async networking is driven by **green threads** and _not_ asyncio. There are **good** reasons for this, but as expected, it does add complexity for contributors.
 
@@ -18,7 +18,7 @@ For contributors wanting to read their way into **wampy**, the `Client` **Peer**
 
 It is _fundamentally_ intended to be **subclassed**.
 
-3rd party applications should subclass and define new methods decorated with **wampy** implemented **WAMP roles** to be useful. The base `Client` will then `REGISTER` these roles using the private  `_register_roles` method. The base `Client` can be used on its own to PUBLISH and CALL other WAMP applications using the `publish` and `rpc` APIs.
+3rd party applications should subclass and define new methods decorated with **wampy** implemented **WAMP roles** to be useful. The base `Client` will then `REGISTER` these roles using the private  `_register_roles` method. The base `Client` can be used on its own to `PUBLISH` to and to `CALL` other WAMP applications using the `publish` and `rpc` APIs.
 
 **Registration** of **Roles** is a part of the **WAMP** protocol. **wampy** looks for methods on the `Client` that are decorated with **Roles** once a **Session** has begun and does this by inspecting your application class instance at runtime. `_register_roles` will only be called once your app receives the `WELCOME` message from a **Router**.
 
